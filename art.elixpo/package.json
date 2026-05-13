@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@google/generative-ai": "^0.14.1",
-    "axios": "^1.7.5",
+    "axios": "^1.15.2",
     "buffer": "^6.0.3",
     "concurrently": "^9.2.1",
     "cors": "^2.8.5",
@@ -30,7 +30,7 @@
     "multer": "^2.0.2",
     "node-fetch": "^2.7.0",
     "request-promise": "^4.2.6",
-    "simple-git": "^3.25.0",
+    "simple-git": "^3.36.0",
     "uuid": "^11.0.3"
   },
   "devDependencies": {
